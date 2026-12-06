@@ -62,5 +62,18 @@ Not built: real payments, real GPS, push notifications, forgot-password, user si
 
 Note: on the free plan the file database is reset when the server restarts, so bookings go back to the sample data. That is fine for a demo.
 
+## Team (CS3014 Applied Human Computer Science, Section 5-A)
+| Roll number | Name | What they built |
+|---|---|---|
+| 24F-0532 | Muhammad Zaeem | Booking flow (routes, seat selection, confirm, success) and the Fastify API for bookings |
+| 24F-0549 | Ahmad Abeer | Cancel booking, live tracking, notifications, and testing of error and empty states |
+| 24F-0637 | Faiq Randhawa | Login, profile, help, admin screens, deployment and the GitHub repository |
+
+All three members worked on the Figma design, the report and the demo video.
+
+Figma design (view-only): https://www.figma.com/design/KHxUpBDW61l9Jf5GOUCRmz
+Demo video: ADD LINK
+Live app: ADD LINK
+
 ## Credits / licences
 Inter font (SIL OFL), Material icons (Apache 2.0), Fastify (MIT). Add your names and who built what here.
