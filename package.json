@@ -1,0 +1,9 @@
+{
+  "name": "fastify-campus-bus",
+  "version": "1.0.0",
+  "description": "Fastify campus bus booking: Fastify back end + plain JS front end",
+  "main": "server/server.js",
+  "scripts": { "start": "node server/server.js", "test": "node server/test.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "fastify": "^5.0.0", "@fastify/static": "^8.0.0", "@fastify/cors": "^10.0.0" }
+}
